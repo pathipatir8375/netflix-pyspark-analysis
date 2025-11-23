@@ -1,0 +1,21 @@
+# Binaries and Environment
+java_env/
+hadoop/
+spark-warehouse/
+*.exe
+*.dll
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Logs and Temporary Files
+*.log
+*.tmp
+derby.log
+metastore_db/
+
+# IDEs
+.vscode/
+.idea/

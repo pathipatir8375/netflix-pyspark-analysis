@@ -1,0 +1,109 @@
+Netflix PySpark Analysis Report
+=============================
+
+================================================================================
+STEP 1: Initializing Spark Session
+================================================================================
+Spark Session created successfully!
+Spark Version: 4.0.1
+Spark Master: local[*]
+
+================================================================================
+STEP 2: Loading Dataset
+================================================================================
+Dataset loaded successfully from: netflix_titles.csv
+
+3.7 Distribution of Content Type (Movie vs TV Show):
+
+3.8 Top 10 Countries by Content Count:
+Saved visualization: visualizations\top_10_countries.png
+
+3.9 Top 10 Genres:
+Saved visualization: visualizations\top_10_genres.png
+
+3.10 Release Year Statistics:
+Saved visualization: visualizations\release_year_distribution.png
+
+Generating Rating Distribution Chart...
+Saved visualization: visualizations\rating_distribution.png
+
+================================================================================
+STEP 4: Data Preprocessing and Cleaning
+================================================================================
+
+4.1 Processing date_added column...
+
+4.2 Processing duration column...
+
+Generating Movie Duration Histogram...
+Saved visualization: visualizations\movie_duration_distribution.png
+
+6.5 Random Forest Accuracy: 0.9804 (98.04%)
+
+Generating Confusion Matrix for Random Forest...
+Saved visualization: visualizations\confusion_matrix_rf.png
+
+6.7 Logistic Regression Accuracy: 0.9534 (95.34%)
+Saved visualization: visualizations\model_accuracy_comparison.png
+
+Feature Importance Scores:
+  has_director             : 0.6318
+  duration_unified         : 0.2945
+  cast_count               : 0.0216
+  release_year             : 0.0186
+  description_length       : 0.0082
+  genre_count              : 0.0071
+  date_added_year          : 0.0065
+  country_count            : 0.0060
+  date_added_month         : 0.0058
+Saved visualization: visualizations\feature_importance.png
+
+7.4 Cluster Characteristics:
+
+Cluster Sizes:
+Saved visualization: visualizations\cluster_sizes.png
+
+Generating PCA Scatter Plot for Clustering...
+Saved visualization: visualizations\clustering_scatter_pca.png
+
+================================================================================
+STEP 8: Results Summary
+================================================================================
+
+8.1 Classification Results:
+  - Random Forest Accuracy: 0.9804 (98.04%)
+  - Logistic Regression Accuracy: 0.9534 (95.34%)
+  - Best Model: Random Forest
+
+8.2 Clustering Results:
+  - Number of Clusters: 5
+  - Silhouette Score: 0.2219
+
+8.3 Key Findings:
+  - The dataset contains both Movies and TV Shows
+  - Classification models can predict content type with reasonable accuracy
+  - Clustering reveals distinct groups of similar content
+  - Features like release_year, duration, and genre_count are important
+
+8.4 Exporting Results for Tableau Visualization...
+  - Exporting to: E:\Imran 4k report PySpark ( zain )\classification_results
+  - Exporting to: E:\Imran 4k report PySpark ( zain )\clustering_results
+  - Exporting to: E:\Imran 4k report PySpark ( zain )\processed_dataset
+  - Export completed successfully.
+
+================================================================================
+STEP 9: Analysis Complete
+================================================================================
+
+Analysis completed successfully!
+
+Next Steps:
+1. Review the classification and clustering results
+2. Import the exported CSV files into Tableau for visualization
+3. Create visualizations showing:
+   - Classification accuracy metrics
+   - Cluster distributions
+   - Feature importance charts
+   - Content trends over time
+
+Spark session stopped.
